@@ -1,0 +1,7 @@
+{
+  "name": "SkyFeed",
+  "description": "A high-performance, real-time Twitter-like platform with AI-powered trend analysis and tweet assistance, featuring full tweet CRUD, social interactions, and a responsive design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
